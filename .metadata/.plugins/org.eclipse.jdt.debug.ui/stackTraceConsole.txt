@@ -1,0 +1,3 @@
+public void addtwo(int a,int b ){
+	
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.emp.Employee"/>
+    <fullyQualifiedTypeName name="org.company.CompanyInfo"/>
+    <fullyQualifiedTypeName name="org.company.Company"/>
+    <fullyQualifiedTypeName name="org.client.Client"/>
+    <fullyQualifiedTypeName name="org.project.Project"/>
+    <fullyQualifiedTypeName name="org.hierachy.CircleMethod"/>
+    <fullyQualifiedTypeName name="org.twowheeler.twoWheeler"/>
+    <fullyQualifiedTypeName name="org.threewheeler.ThreeWheeler"/>
+    <fullyQualifiedTypeName name="org.fourwheeler.FourWheeler"/>
+    <fullyQualifiedTypeName name="org.road.Road"/>
+    <fullyQualifiedTypeName name="org.air.Air"/>
+    <fullyQualifiedTypeName name="org.water.Water"/>
+    <fullyQualifiedTypeName name="java.lang.Void"/>
+    <fullyQualifiedTypeName name="org.abstraction2.Bike"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="com.sun.tools.javac.launcher.Main"/>
+    <fullyQualifiedTypeName name="org.test.Dog"/>
+    <fullyQualifiedTypeName name="com.sun.source.tree.WhileLoopTree"/>
+    <fullyQualifiedTypeName name="com.sun.org.apache.xalan.internal.xsltc.dom.ArrayNodeListIterator"/>
+    <fullyQualifiedTypeName name="java.util.LinkedList"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="java.lang.StringBuilder"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="java.io.File"/>
+    <fullyQualifiedTypeName name="org.apache.commons.io.FileUtils"/>
+    <fullyQualifiedTypeName name="org.methodoverride.Animal"/>
+</qualifiedTypeNameHistroy>

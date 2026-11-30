@@ -1,0 +1,14 @@
+package org.methodoverload;
+
+public class MethodOverloading {
+public void addtwo(int a,int b ) {
+
+	System.out.println("Sum of two integers:"+result1)
+}
+public void addthree() {
+	System.out.println("Sum of three integers:"+result2)
+}
+public void adddouble() {
+	System.out.println("Sum of two doubles:"+resul3t)
+}
+}
